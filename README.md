@@ -69,6 +69,7 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 | **20** | [Advanced Streams](Day-20-Advanced-Streams) | Optional API, Collectors, groupingBy, partitioningBy, flatMap, Reductions | ✅ Completed |
 | **21** | [Enums & Inner Classes](Day-21-Enums-Inner-Classes) | Enum Basics, Fields & Methods, State Machines, Nested & Anonymous Inner Classes | ✅ Completed |
 
+
 ---
 
 ## 🔜 Coming Up Next
