@@ -5,7 +5,7 @@
 # ☕ Java Learning Journey
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Progress](https://img.shields.io/badge/Progress-Day%2020%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
+[![Progress](https://img.shields.io/badge/Progress-Day%2021%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Learning-Pace](https://img.shields.io/badge/Daily%20Practice-Consistent-3b82f6?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Built-By](https://img.shields.io/badge/Built%20By-Tejas-f97316?style=for-the-badge)](https://github.com/tejasbargat16-ux)
 
@@ -67,14 +67,14 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 | **18** | [Multithreading](Day-18-Multithreading) | Thread Class, Runnable Interface, `sleep()`, `join()`, Synchronization & Race Conditions | ✅ Completed |
 | **19** | [Lambda & Functional Programming](Day-19-Lambda-Functional-Programming) | Lambda Expressions, Functional Interfaces, Method References, Stream Basics | ✅ Completed |
 | **20** | [Advanced Streams](Day-20-Advanced-Streams) | Optional API, Collectors, groupingBy, partitioningBy, flatMap, Reductions | ✅ Completed |
-
+| **21** | [Enums & Inner Classes](Day-21-Enums-Inner-Classes) | Enum Basics, Fields & Methods, State Machines, Nested & Anonymous Inner Classes | ✅ Completed |
 
 ---
 
 ## 🔜 Coming Up Next
 
 ```
-Day 21 - 25: Advanced Multithreading, Thread Pools, ExecutorService & Concurrency
+Day 22 - 25: Advanced Multithreading, Thread Pools, ExecutorService & Concurrency
 Day 26 - 35: Serialization, Java I/O vs NIO & Design Patterns
 Day 36 - 45: JDBC & MySQL Database Connectivity (CRUD Operations & PreparedStatements)
 Day 46 - 55: Spring Boot & RESTful Web Services / Java GUI Development
@@ -160,6 +160,7 @@ classDiagram
 | **18** | Multithreading | [📓 Open notes](Notes/Day-18-Multithreading.md) |
 | **19** | Lambda Functional Programming | [📓 Open notes](Notes/Day-19-Lambda-Functional-Programming.md) |
 | **20** | Advanced Streams | [📓 Open notes](Notes/Day-20-Advanced-Streams.md) |
+| **21** | Enums Inner Classes | [📓 Open notes](Notes/Day-21-Enums-Inner-Classes.md) |
 <!-- NOTES:END -->
 
 ---
@@ -169,7 +170,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**24 folders · 305 files** — tap a folder to expand 👇
+**25 folders · 318 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -572,7 +573,25 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Notes</b> — 20 files</summary>
+<summary>📁 <b>Day-21-Enums-Inner-Classes</b> — 12 files</summary>
+
+- ☕ [CoffeeShopApp.java](Day-21-Enums-Inner-Classes/CoffeeShopApp.java)
+- ☕ [DrinkType.java](Day-21-Enums-Inner-Classes/DrinkType.java)
+- ☕ [EnumAdvanced.java](Day-21-Enums-Inner-Classes/EnumAdvanced.java)
+- ☕ [EnumBasics.java](Day-21-Enums-Inner-Classes/EnumBasics.java)
+- ☕ [InnerClassDemo.java](Day-21-Enums-Inner-Classes/InnerClassDemo.java)
+- ☕ [Operation.java](Day-21-Enums-Inner-Classes/Operation.java)
+- ☕ [Order.java](Day-21-Enums-Inner-Classes/Order.java)
+- ☕ [OrderStatus.java](Day-21-Enums-Inner-Classes/OrderStatus.java)
+- ☕ [PracticeSolutions.java](Day-21-Enums-Inner-Classes/PracticeSolutions.java)
+- ☕ [Priority.java](Day-21-Enums-Inner-Classes/Priority.java)
+- 📝 [README.md](Day-21-Enums-Inner-Classes/README.md)
+- ☕ [Size.java](Day-21-Enums-Inner-Classes/Size.java)
+
+</details>
+
+<details>
+<summary>📁 <b>Notes</b> — 21 files</summary>
 
 - 📝 [Day-01-Basics.md](Notes/Day-01-Basics.md)
 - 📝 [Day-02-Input-Operators.md](Notes/Day-02-Input-Operators.md)
@@ -594,6 +613,7 @@ classDiagram
 - 📝 [Day-18-Multithreading.md](Notes/Day-18-Multithreading.md)
 - 📝 [Day-19-Lambda-Functional-Programming.md](Notes/Day-19-Lambda-Functional-Programming.md)
 - 📝 [Day-20-Advanced-Streams.md](Notes/Day-20-Advanced-Streams.md)
+- 📝 [Day-21-Enums-Inner-Classes.md](Notes/Day-21-Enums-Inner-Classes.md)
 
 </details>
 
@@ -666,7 +686,7 @@ classDiagram
 
 ## 📈 Current Progress
 
-- **Completed:** Day 20 of 60 days
+- **Completed:** Day 21 of 60 days
 - **Status:** In Progress 🚀
 - **Started:** September 2026
 
