@@ -5,7 +5,7 @@
 # ☕ Java Learning Journey
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Progress](https://img.shields.io/badge/Progress-Day%2021%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
+[![Progress](https://img.shields.io/badge/Progress-Day%2022%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Learning-Pace](https://img.shields.io/badge/Daily%20Practice-Consistent-3b82f6?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Built-By](https://img.shields.io/badge/Built%20By-Tejas-f97316?style=for-the-badge)](https://github.com/tejasbargat16-ux)
 
@@ -68,6 +68,8 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 | **19** | [Lambda & Functional Programming](Day-19-Lambda-Functional-Programming) | Lambda Expressions, Functional Interfaces, Method References, Stream Basics | ✅ Completed |
 | **20** | [Advanced Streams](Day-20-Advanced-Streams) | Optional API, Collectors, groupingBy, partitioningBy, flatMap, Reductions | ✅ Completed |
 | **21** | [Enums & Inner Classes](Day-21-Enums-Inner-Classes) | Enum Basics, Fields & Methods, State Machines, Nested & Anonymous Inner Classes | ✅ Completed |
+| **22** | [Object Wrapper Immutable](Day-22-Object-Wrapper-Immutable) | Object class: toString(), equals(), hashCode(), getClass(), equals/hashCode contract and what breaks without it (HashSet/HashMap), Wrapper classes, autoboxing/unboxing, parsing, Integer cache, Common traps: == on wrappers, null unboxing, list.remove(int) vs remove(Object) | ✅ Completed |
+
 
 
 ---
@@ -162,6 +164,7 @@ classDiagram
 | **19** | Lambda Functional Programming | [📓 Open notes](Notes/Day-19-Lambda-Functional-Programming.md) |
 | **20** | Advanced Streams | [📓 Open notes](Notes/Day-20-Advanced-Streams.md) |
 | **21** | Enums Inner Classes | [📓 Open notes](Notes/Day-21-Enums-Inner-Classes.md) |
+| **22** | Object Wrapper Immutable | [📓 Open notes](Notes/Day-22-Object-Wrapper-Immutable.md) |
 <!-- NOTES:END -->
 
 ---
@@ -171,7 +174,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**25 folders · 318 files** — tap a folder to expand 👇
+**26 folders · 331 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -592,7 +595,25 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Notes</b> — 21 files</summary>
+<summary>📁 <b>Day-22-Object-Wrapper-Immutable</b> — 12 files</summary>
+
+- ☕ [Book.java](Day-22-Object-Wrapper-Immutable/Book.java)
+- ☕ [BrokenBook.java](Day-22-Object-Wrapper-Immutable/BrokenBook.java)
+- ☕ [Cart.java](Day-22-Object-Wrapper-Immutable/Cart.java)
+- ☕ [Course.java](Day-22-Object-Wrapper-Immutable/Course.java)
+- ☕ [ImmutableDemo.java](Day-22-Object-Wrapper-Immutable/ImmutableDemo.java)
+- ☕ [ObjectMethodsDemo.java](Day-22-Object-Wrapper-Immutable/ObjectMethodsDemo.java)
+- ☕ [PlainBook.java](Day-22-Object-Wrapper-Immutable/PlainBook.java)
+- ☕ [PracticeSolutions.java](Day-22-Object-Wrapper-Immutable/PracticeSolutions.java)
+- ☕ [Product.java](Day-22-Object-Wrapper-Immutable/Product.java)
+- 📝 [README.md](Day-22-Object-Wrapper-Immutable/README.md)
+- ☕ [ShopApp.java](Day-22-Object-Wrapper-Immutable/ShopApp.java)
+- ☕ [WrapperDemo.java](Day-22-Object-Wrapper-Immutable/WrapperDemo.java)
+
+</details>
+
+<details>
+<summary>📁 <b>Notes</b> — 22 files</summary>
 
 - 📝 [Day-01-Basics.md](Notes/Day-01-Basics.md)
 - 📝 [Day-02-Input-Operators.md](Notes/Day-02-Input-Operators.md)
@@ -615,6 +636,7 @@ classDiagram
 - 📝 [Day-19-Lambda-Functional-Programming.md](Notes/Day-19-Lambda-Functional-Programming.md)
 - 📝 [Day-20-Advanced-Streams.md](Notes/Day-20-Advanced-Streams.md)
 - 📝 [Day-21-Enums-Inner-Classes.md](Notes/Day-21-Enums-Inner-Classes.md)
+- 📝 [Day-22-Object-Wrapper-Immutable.md](Notes/Day-22-Object-Wrapper-Immutable.md)
 
 </details>
 
@@ -687,7 +709,7 @@ classDiagram
 
 ## 📈 Current Progress
 
-- **Completed:** Day 21 of 60 days
+- **Completed:** Day 22 of 60 days
 - **Status:** In Progress 🚀
 - **Started:** September 2026
 
