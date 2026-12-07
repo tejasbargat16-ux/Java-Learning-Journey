@@ -5,7 +5,7 @@
 # ☕ Java Learning Journey
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Progress](https://img.shields.io/badge/Progress-Day%2022%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
+[![Progress](https://img.shields.io/badge/Progress-Day%2023%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Learning-Pace](https://img.shields.io/badge/Daily%20Practice-Consistent-3b82f6?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Built-By](https://img.shields.io/badge/Built%20By-Tejas-f97316?style=for-the-badge)](https://github.com/tejasbargat16-ux)
 
@@ -69,6 +69,8 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 | **20** | [Advanced Streams](Day-20-Advanced-Streams) | Optional API, Collectors, groupingBy, partitioningBy, flatMap, Reductions | ✅ Completed |
 | **21** | [Enums & Inner Classes](Day-21-Enums-Inner-Classes) | Enum Basics, Fields & Methods, State Machines, Nested & Anonymous Inner Classes | ✅ Completed |
 | **22** | [Object Wrapper Immutable](Day-22-Object-Wrapper-Immutable) | Object class: toString(), equals(), hashCode(), getClass(), equals/hashCode contract and what breaks without it (HashSet/HashMap), Wrapper classes, autoboxing/unboxing, parsing, Integer cache, Common traps: == on wrappers, null unboxing, list.remove(int) vs remove(Object) | ✅ Completed |
+| **23** | [JVM Memory Static Final](Day-23-JVM-Memory-Static-Final) | JDK vs JRE vs JVM, JVM architecture (class loader, runtime data areas, execution engine), Stack vs Heap, pass-by-value, StackOverflowError / OutOfMemoryError, String Pool, intern(), == vs equals(), compile-time constant folding, Garbage Collection: reachability, generations, island of isolation, WeakReference | ✅ Completed |
+
 
 
 
@@ -165,6 +167,7 @@ classDiagram
 | **20** | Advanced Streams | [📓 Open notes](Notes/Day-20-Advanced-Streams.md) |
 | **21** | Enums Inner Classes | [📓 Open notes](Notes/Day-21-Enums-Inner-Classes.md) |
 | **22** | Object Wrapper Immutable | [📓 Open notes](Notes/Day-22-Object-Wrapper-Immutable.md) |
+| **23** | JVM Memory Static Final | [📓 Open notes](Notes/Day-23-JVM-Memory-Static-Final.md) |
 <!-- NOTES:END -->
 
 ---
@@ -174,7 +177,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**26 folders · 331 files** — tap a folder to expand 👇
+**27 folders · 343 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -613,7 +616,24 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Notes</b> — 22 files</summary>
+<summary>📁 <b>Day-23-JVM-Memory-Static-Final</b> — 11 files</summary>
+
+- ☕ [CardRegistry.java](Day-23-JVM-Memory-Static-Final/CardRegistry.java)
+- ☕ [CollegeConfig.java](Day-23-JVM-Memory-Static-Final/CollegeConfig.java)
+- ☕ [GcDemo.java](Day-23-JVM-Memory-Static-Final/GcDemo.java)
+- ☕ [IdCard.java](Day-23-JVM-Memory-Static-Final/IdCard.java)
+- ☕ [IdCardApp.java](Day-23-JVM-Memory-Static-Final/IdCardApp.java)
+- ☕ [InitOrderDemo.java](Day-23-JVM-Memory-Static-Final/InitOrderDemo.java)
+- ☕ [MemoryDemo.java](Day-23-JVM-Memory-Static-Final/MemoryDemo.java)
+- ☕ [PracticeSolutions.java](Day-23-JVM-Memory-Static-Final/PracticeSolutions.java)
+- 📝 [README.md](Day-23-JVM-Memory-Static-Final/README.md)
+- ☕ [StaticFinalDemo.java](Day-23-JVM-Memory-Static-Final/StaticFinalDemo.java)
+- ☕ [StringPoolDemo.java](Day-23-JVM-Memory-Static-Final/StringPoolDemo.java)
+
+</details>
+
+<details>
+<summary>📁 <b>Notes</b> — 23 files</summary>
 
 - 📝 [Day-01-Basics.md](Notes/Day-01-Basics.md)
 - 📝 [Day-02-Input-Operators.md](Notes/Day-02-Input-Operators.md)
@@ -637,6 +657,7 @@ classDiagram
 - 📝 [Day-20-Advanced-Streams.md](Notes/Day-20-Advanced-Streams.md)
 - 📝 [Day-21-Enums-Inner-Classes.md](Notes/Day-21-Enums-Inner-Classes.md)
 - 📝 [Day-22-Object-Wrapper-Immutable.md](Notes/Day-22-Object-Wrapper-Immutable.md)
+- 📝 [Day-23-JVM-Memory-Static-Final.md](Notes/Day-23-JVM-Memory-Static-Final.md)
 
 </details>
 
@@ -709,7 +730,7 @@ classDiagram
 
 ## 📈 Current Progress
 
-- **Completed:** Day 22 of 60 days
+- **Completed:** Day 23 of 60 days
 - **Status:** In Progress 🚀
 - **Started:** September 2026
 
