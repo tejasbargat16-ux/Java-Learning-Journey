@@ -5,7 +5,7 @@
 # ☕ Java Learning Journey
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Progress](https://img.shields.io/badge/Progress-Day%2023%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
+[![Progress](https://img.shields.io/badge/Progress-Day%2024%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Learning-Pace](https://img.shields.io/badge/Daily%20Practice-Consistent-3b82f6?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Built-By](https://img.shields.io/badge/Built%20By-Tejas-f97316?style=for-the-badge)](https://github.com/tejasbargat16-ux)
 
@@ -70,6 +70,8 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 | **21** | [Enums & Inner Classes](Day-21-Enums-Inner-Classes) | Enum Basics, Fields & Methods, State Machines, Nested & Anonymous Inner Classes | ✅ Completed |
 | **22** | [Object Wrapper Immutable](Day-22-Object-Wrapper-Immutable) | Object class: toString(), equals(), hashCode(), getClass(), equals/hashCode contract and what breaks without it (HashSet/HashMap), Wrapper classes, autoboxing/unboxing, parsing, Integer cache, Common traps: == on wrappers, null unboxing, list.remove(int) vs remove(Object) | ✅ Completed |
 | **23** | [JVM Memory Static Final](Day-23-JVM-Memory-Static-Final) | JDK vs JRE vs JVM, JVM architecture (class loader, runtime data areas, execution engine), Stack vs Heap, pass-by-value, StackOverflowError / OutOfMemoryError, String Pool, intern(), == vs equals(), compile-time constant folding, Garbage Collection: reachability, generations, island of isolation, WeakReference | ✅ Completed |
+| **24** | [Packages Design Patterns](Day-24-Packages-Design-Patterns) | Packages, import, import static, folder structure, javac -d, java -cp, Access modifiers: private, default, protected, public, Singleton (eager, double-checked locking, enum), Factory, Strategy (with lambdas), Observer | ✅ Completed |
+
 
 
 
@@ -168,6 +170,7 @@ classDiagram
 | **21** | Enums Inner Classes | [📓 Open notes](Notes/Day-21-Enums-Inner-Classes.md) |
 | **22** | Object Wrapper Immutable | [📓 Open notes](Notes/Day-22-Object-Wrapper-Immutable.md) |
 | **23** | JVM Memory Static Final | [📓 Open notes](Notes/Day-23-JVM-Memory-Static-Final.md) |
+| **24** | Packages Design Patterns | [📓 Open notes](Notes/Day-24-Packages-Design-Patterns.md) |
 <!-- NOTES:END -->
 
 ---
@@ -177,7 +180,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**27 folders · 343 files** — tap a folder to expand 👇
+**28 folders · 355 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -633,7 +636,24 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Notes</b> — 23 files</summary>
+<summary>📁 <b>Day-24-Packages-Design-Patterns</b> — 11 files</summary>
+
+- 📝 [README.md](Day-24-Packages-Design-Patterns/README.md)
+- ☕ [src/com/tejas/access/AccessDemo.java](Day-24-Packages-Design-Patterns/src/com/tejas/access/AccessDemo.java)
+- ☕ [src/com/tejas/access/Vault.java](Day-24-Packages-Design-Patterns/src/com/tejas/access/Vault.java)
+- ☕ [src/com/tejas/access/other/OtherAccessDemo.java](Day-24-Packages-Design-Patterns/src/com/tejas/access/other/OtherAccessDemo.java)
+- ☕ [src/com/tejas/hub/app/HubApp.java](Day-24-Packages-Design-Patterns/src/com/tejas/hub/app/HubApp.java)
+- ☕ [src/com/tejas/hub/channel/Channel.java](Day-24-Packages-Design-Patterns/src/com/tejas/hub/channel/Channel.java)
+- ☕ [src/com/tejas/hub/channel/ChannelFactory.java](Day-24-Packages-Design-Patterns/src/com/tejas/hub/channel/ChannelFactory.java)
+- ☕ [src/com/tejas/hub/core/NotificationHub.java](Day-24-Packages-Design-Patterns/src/com/tejas/hub/core/NotificationHub.java)
+- ☕ [src/com/tejas/hub/model/Notification.java](Day-24-Packages-Design-Patterns/src/com/tejas/hub/model/Notification.java)
+- ☕ [src/com/tejas/patterns/PatternsDemo.java](Day-24-Packages-Design-Patterns/src/com/tejas/patterns/PatternsDemo.java)
+- ☕ [src/com/tejas/practice/PracticeSolutions.java](Day-24-Packages-Design-Patterns/src/com/tejas/practice/PracticeSolutions.java)
+
+</details>
+
+<details>
+<summary>📁 <b>Notes</b> — 24 files</summary>
 
 - 📝 [Day-01-Basics.md](Notes/Day-01-Basics.md)
 - 📝 [Day-02-Input-Operators.md](Notes/Day-02-Input-Operators.md)
@@ -658,6 +678,7 @@ classDiagram
 - 📝 [Day-21-Enums-Inner-Classes.md](Notes/Day-21-Enums-Inner-Classes.md)
 - 📝 [Day-22-Object-Wrapper-Immutable.md](Notes/Day-22-Object-Wrapper-Immutable.md)
 - 📝 [Day-23-JVM-Memory-Static-Final.md](Notes/Day-23-JVM-Memory-Static-Final.md)
+- 📝 [Day-24-Packages-Design-Patterns.md](Notes/Day-24-Packages-Design-Patterns.md)
 
 </details>
 
@@ -730,7 +751,7 @@ classDiagram
 
 ## 📈 Current Progress
 
-- **Completed:** Day 23 of 60 days
+- **Completed:** Day 24 of 60 days
 - **Status:** In Progress 🚀
 - **Started:** September 2026
 
