@@ -53,3 +53,6 @@ java -cp out com.tejas.hub.app.HubApp
 
 ## Mini-Project
 **Smart Notification Hub** — Singleton hub, Factory for channels, Strategy for formatting, Observer for delivery events.
+
+## Output
+![Day 24 Output](assets/Day-24-Packages-Design-Patterns.png)

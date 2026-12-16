@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 
 public class PatternsDemo {
 
@@ -68,32 +69,80 @@ public class PatternsDemo {
 
     static class Circle implements Shape {
         private final double r;
-        Circle(double r) { this.r = r; }
+
+        Circle(double r) {
+            if (r <= 0) {
+                throw new IllegalArgumentException("Radius must be positive");
+            }
+            this.r = r;
+        }
+
+        @Override
         public double area() { return Math.PI * r * r; }
+
+        @Override
         public String name() { return "Circle"; }
     }
 
     static class Rectangle implements Shape {
         private final double w, h;
-        Rectangle(double w, double h) { this.w = w; this.h = h; }
+
+        Rectangle(double w, double h) {
+            if (w <= 0 || h <= 0) {
+                throw new IllegalArgumentException("Width and height must be positive");
+            }
+            this.w = w;
+            this.h = h;
+        }
+
+        @Override
         public double area() { return w * h; }
+
+        @Override
         public String name() { return "Rectangle"; }
     }
 
     static class Square implements Shape {
         private final double side;
-        Square(double side) { this.side = side; }
+
+        Square(double side) {
+            if (side <= 0) {
+                throw new IllegalArgumentException("Side must be positive");
+            }
+            this.side = side;
+        }
+
+        @Override
         public double area() { return side * side; }
+
+        @Override
         public String name() { return "Square"; }
     }
 
     static class ShapeFactory {
         static Shape create(String type, double... dims) {
+            if (type == null) {
+                throw new IllegalArgumentException("Shape type cannot be null");
+            }
             switch (type.toLowerCase()) {
-                case "circle":    return new Circle(dims[0]);
-                case "rectangle": return new Rectangle(dims[0], dims[1]);
-                case "square":    return new Square(dims[0]);
-                default: throw new IllegalArgumentException("Unknown shape: " + type);
+                case "circle":
+                    requireDims(type, dims, 1);
+                    return new Circle(dims[0]);
+                case "rectangle":
+                    requireDims(type, dims, 2);
+                    return new Rectangle(dims[0], dims[1]);
+                case "square":
+                    requireDims(type, dims, 1);
+                    return new Square(dims[0]);
+                default:
+                    throw new IllegalArgumentException("Unknown shape: " + type);
+            }
+        }
+
+        private static void requireDims(String type, double[] dims, int expected) {
+            if (dims == null || dims.length < expected) {
+                throw new IllegalArgumentException(
+                        type + " requires at least " + expected + " dimension(s)");
             }
         }
     }
@@ -124,9 +173,16 @@ public class PatternsDemo {
     static class Checkout {
         private DiscountStrategy strategy = price -> price;   // default: no discount
 
-        void setStrategy(DiscountStrategy strategy) { this.strategy = strategy; }
+        void setStrategy(DiscountStrategy strategy) {
+            this.strategy = Objects.requireNonNull(strategy, "DiscountStrategy cannot be null");
+        }
 
-        int pay(int price) { return strategy.apply(price); }
+        int pay(int price) {
+            if (price < 0) {
+                throw new IllegalArgumentException("Price cannot be negative");
+            }
+            return strategy.apply(price);
+        }
     }
 
     private static void strategyDemo() {
@@ -156,17 +212,29 @@ public class PatternsDemo {
         private final List<PriceListener> listeners = new ArrayList<>();
 
         StockTicker(String symbol, int price) {
-            this.symbol = symbol;
+            this.symbol = Objects.requireNonNull(symbol, "Symbol cannot be null");
+            if (price <= 0) {
+                throw new IllegalArgumentException("Initial price must be positive");
+            }
             this.price = price;
         }
 
-        void subscribe(PriceListener l)   { listeners.add(l); }
+        void subscribe(PriceListener l) {
+            listeners.add(Objects.requireNonNull(l, "PriceListener cannot be null"));
+        }
+
         void unsubscribe(PriceListener l) { listeners.remove(l); }
 
         void setPrice(int newPrice) {
+            if (newPrice <= 0) {
+                throw new IllegalArgumentException("Price must be positive");
+            }
+            if (newPrice == this.price) {
+                return;
+            }
             int old = this.price;
             this.price = newPrice;
-            for (PriceListener l : listeners) {
+            for (PriceListener l : new ArrayList<>(listeners)) {
                 l.onPriceChange(symbol, old, newPrice);
             }
         }
@@ -179,7 +247,8 @@ public class PatternsDemo {
         PriceListener logger = (sym, oldP, newP) ->
                 System.out.println("   [Logger] " + sym + ": " + oldP + " -> " + newP);
         PriceListener alert = (sym, oldP, newP) -> {
-            int pct = Math.abs(newP - oldP) * 100 / oldP;
+            if (oldP <= 0) return;
+            long pct = Math.abs((long) newP - oldP) * 100 / oldP;
             if (pct >= 2) {
                 System.out.println("   [Alert] " + sym + " moved by " + pct + "%");
             }
