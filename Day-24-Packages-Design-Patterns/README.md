@@ -11,11 +11,26 @@ Part of my **Java-Learning-Journey** (Java 8+).
 
 ## Project Structure
 ```text
-src/com/tejas/
-├── access/      Vault, AccessDemo, other/OtherAccessDemo
-├── patterns/    PatternsDemo
-├── practice/    PracticeSolutions
-└── hub/         model, channel, core, app  (Smart Notification Hub)
+Java-Learning-Journey/
+└── Day-24-Packages-Design-Patterns/
+    ├── src/
+    │   └── com/tejas/
+    │       ├── access/
+    │       │   ├── Vault.java
+    │       │   ├── AccessDemo.java
+    │       │   └── other/
+    │       │       └── OtherAccessDemo.java
+    │       ├── patterns/
+    │       │   └── PatternsDemo.java
+    │       ├── practice/
+    │       │   └── PracticeSolutions.java
+    │       └── hub/
+    │           ├── model/Notification.java
+    │           ├── channel/Channel.java
+    │           ├── channel/ChannelFactory.java
+    │           ├── core/NotificationHub.java
+    │           └── app/HubApp.java
+    └── README.md
 ```
 
 ## How to Run
