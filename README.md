@@ -77,6 +77,7 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 
 
 
+
 ---
 
 ## 🔜 Coming Up Next
@@ -181,7 +182,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**28 folders · 355 files** — tap a folder to expand 👇
+**28 folders · 356 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -637,9 +638,10 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Day-24-Packages-Design-Patterns</b> — 11 files</summary>
+<summary>📁 <b>Day-24-Packages-Design-Patterns</b> — 12 files</summary>
 
 - 📝 [README.md](Day-24-Packages-Design-Patterns/README.md)
+- 🖼️ [assets/Day-24-Packages-Design-Patterns.png](Day-24-Packages-Design-Patterns/assets/Day-24-Packages-Design-Patterns.png)
 - ☕ [src/com/tejas/access/AccessDemo.java](Day-24-Packages-Design-Patterns/src/com/tejas/access/AccessDemo.java)
 - ☕ [src/com/tejas/access/Vault.java](Day-24-Packages-Design-Patterns/src/com/tejas/access/Vault.java)
 - ☕ [src/com/tejas/access/other/OtherAccessDemo.java](Day-24-Packages-Design-Patterns/src/com/tejas/access/other/OtherAccessDemo.java)
