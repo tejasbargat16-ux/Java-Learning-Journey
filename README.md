@@ -5,7 +5,7 @@
 # ☕ Java Learning Journey
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Progress](https://img.shields.io/badge/Progress-Day%2024%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
+[![Progress](https://img.shields.io/badge/Progress-Day%2025%20of%2060-22c55e?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Learning-Pace](https://img.shields.io/badge/Daily%20Practice-Consistent-3b82f6?style=for-the-badge)](https://github.com/tejasbargat16-ux/Java-Learning-Journey)
 [![Built-By](https://img.shields.io/badge/Built%20By-Tejas-f97316?style=for-the-badge)](https://github.com/tejasbargat16-ux)
 
@@ -71,6 +71,8 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 | **22** | [Object Wrapper Immutable](Day-22-Object-Wrapper-Immutable) | Object class: toString(), equals(), hashCode(), getClass(), equals/hashCode contract and what breaks without it (HashSet/HashMap), Wrapper classes, autoboxing/unboxing, parsing, Integer cache, Common traps: == on wrappers, null unboxing, list.remove(int) vs remove(Object) | ✅ Completed |
 | **23** | [JVM Memory Static Final](Day-23-JVM-Memory-Static-Final) | JDK vs JRE vs JVM, JVM architecture (class loader, runtime data areas, execution engine), Stack vs Heap, pass-by-value, StackOverflowError / OutOfMemoryError, String Pool, intern(), == vs equals(), compile-time constant folding, Garbage Collection: reachability, generations, island of isolation, WeakReference | ✅ Completed |
 | **24** | [Packages Design Patterns](Day-24-Packages-Design-Patterns) | Packages, import, import static, folder structure, javac -d, java -cp, Access modifiers: private, default, protected, public, Singleton (eager, double-checked locking, enum), Factory, Strategy (with lambdas), Observer | ✅ Completed |
+| **25** | [Modern Java](Day-25-Modern-Java) | var — local variable type inference (restrictions on initializer / null), Text blocks () and String::formatted, Switch expressions (arrow rules, multiple cases, yield, exhaustive enum coverage), String methods: isBlank(), strip(), repeat(), lines() | ✅ Completed |
+
 
 
 
@@ -173,6 +175,7 @@ classDiagram
 | **22** | Object Wrapper Immutable | [📓 Open notes](Notes/Day-22-Object-Wrapper-Immutable.md) |
 | **23** | JVM Memory Static Final | [📓 Open notes](Notes/Day-23-JVM-Memory-Static-Final.md) |
 | **24** | Packages Design Patterns | [📓 Open notes](Notes/Day-24-Packages-Design-Patterns.md) |
+| **25** | Modern Java | [📓 Open notes](Notes/Day-25-Modern-Java.md) |
 <!-- NOTES:END -->
 
 ---
@@ -182,7 +185,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**28 folders · 356 files** — tap a folder to expand 👇
+**29 folders · 358 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -656,7 +659,14 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Notes</b> — 24 files</summary>
+<summary>📁 <b>Day-25-Modern-Java</b> — 1 files</summary>
+
+- 📝 [README.md](Day-25-Modern-Java/README.md)
+
+</details>
+
+<details>
+<summary>📁 <b>Notes</b> — 25 files</summary>
 
 - 📝 [Day-01-Basics.md](Notes/Day-01-Basics.md)
 - 📝 [Day-02-Input-Operators.md](Notes/Day-02-Input-Operators.md)
@@ -682,6 +692,7 @@ classDiagram
 - 📝 [Day-22-Object-Wrapper-Immutable.md](Notes/Day-22-Object-Wrapper-Immutable.md)
 - 📝 [Day-23-JVM-Memory-Static-Final.md](Notes/Day-23-JVM-Memory-Static-Final.md)
 - 📝 [Day-24-Packages-Design-Patterns.md](Notes/Day-24-Packages-Design-Patterns.md)
+- 📝 [Day-25-Modern-Java.md](Notes/Day-25-Modern-Java.md)
 
 </details>
 
@@ -754,7 +765,7 @@ classDiagram
 
 ## 📈 Current Progress
 
-- **Completed:** Day 24 of 60 days
+- **Completed:** Day 25 of 60 days
 - **Status:** In Progress 🚀
 - **Started:** September 2026
 
