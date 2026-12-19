@@ -80,6 +80,7 @@ This repository documents my structured 60-day roadmap from core syntax fundamen
 
 
 
+
 ---
 
 ## 🔜 Coming Up Next
@@ -185,7 +186,7 @@ classDiagram
 > 🤖 This section is auto-updated by a GitHub Action on every push.
 
 <!-- STRUCTURE:START -->
-**29 folders · 358 files** — tap a folder to expand 👇
+**29 folders · 366 files** — tap a folder to expand 👇
 
 <details>
 <summary>📁 <b>Day-01-Basics</b> — 8 files</summary>
@@ -659,9 +660,17 @@ classDiagram
 </details>
 
 <details>
-<summary>📁 <b>Day-25-Modern-Java</b> — 1 files</summary>
+<summary>📁 <b>Day-25-Modern-Java</b> — 9 files</summary>
 
 - 📝 [README.md](Day-25-Modern-Java/README.md)
+- ☕ [src/com/tejas/modern/RecordDemo.java](Day-25-Modern-Java/src/com/tejas/modern/RecordDemo.java)
+- ☕ [src/com/tejas/modern/SealedDemo.java](Day-25-Modern-Java/src/com/tejas/modern/SealedDemo.java)
+- ☕ [src/com/tejas/modern/SwitchTextBlockDemo.java](Day-25-Modern-Java/src/com/tejas/modern/SwitchTextBlockDemo.java)
+- ☕ [src/com/tejas/modern/VarAndStringDemo.java](Day-25-Modern-Java/src/com/tejas/modern/VarAndStringDemo.java)
+- ☕ [src/com/tejas/modern/practice/PracticeSolutions.java](Day-25-Modern-Java/src/com/tejas/modern/practice/PracticeSolutions.java)
+- ☕ [src/com/tejas/modern/wallet/Transaction.java](Day-25-Modern-Java/src/com/tejas/modern/wallet/Transaction.java)
+- ☕ [src/com/tejas/modern/wallet/Wallet.java](Day-25-Modern-Java/src/com/tejas/modern/wallet/Wallet.java)
+- ☕ [src/com/tejas/modern/wallet/WalletApp.java](Day-25-Modern-Java/src/com/tejas/modern/wallet/WalletApp.java)
 
 </details>
 
